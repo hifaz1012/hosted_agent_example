@@ -42,8 +42,8 @@ def main():
             container_protocol_versions=[
                 ProtocolVersionRecord(protocol=AgentProtocol.RESPONSES, version="v1")
             ],
-            cpu="1",
-            memory="2Gi",
+            cpu="2",
+            memory="4Gi",
             image=CONTAINER_IMAGE,
             environment_variables={
                 "AZURE_AI_PROJECT_ENDPOINT": PROJECT_ENDPOINT,

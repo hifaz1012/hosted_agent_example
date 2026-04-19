@@ -90,7 +90,7 @@ def main():
     # This example uses Azure AI Search to ground the agent with an HR knowledge base.
     kb_context = AzureAISearchContextProvider(
         endpoint=SEARCH_ENDPOINT,
-        knowledge_base_name="kb1-hr",
+        knowledge_base_name="fund-asset-ks",
         credential=_credential,
         mode="agentic",
         knowledge_base_output_mode="answer_synthesis",

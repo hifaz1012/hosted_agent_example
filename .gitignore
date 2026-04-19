@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 *.pyo
 .venv/
+test_env/
 .vscode/
 *.egg-info/
 dist/

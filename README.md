@@ -71,6 +71,10 @@ az acr create --name <your-acr-name> --resource-group <your-rg> --sku Basic
 az acr login --name <your-acr-name>
 docker tag my-agent:latest <your-acr-name>.azurecr.io/my-agent:latest
 docker push <your-acr-name>.azurecr.io/my-agent:latest
+
+az acr create --name foundryagentsreg --resource-group test-agent --sku Basic
+docker tag my-agent:latest foundryagentsreg.azurecr.io/my-agent:latest
+docker push foundryagentsreg.azurecr.io/my-agent:latest
 ```
 
 ### Step 4: Register the agent in Foundry (`deploy.py`)

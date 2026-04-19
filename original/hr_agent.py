@@ -35,7 +35,7 @@ async def run_hr_agent(query: str) -> str:
             ) as client,
             AzureAISearchContextProvider(
                 endpoint=SEARCH_ENDPOINT,
-                knowledge_base_name="kb1-hr",
+                knowledge_base_name="fund-asset-ks",
                 credential=credential,
                 mode="agentic",
                 knowledge_base_output_mode="answer_synthesis",
